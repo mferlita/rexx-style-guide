@@ -389,10 +389,10 @@ communicating with the computer.
    ```
   
 ### String Literals
-* #### Always quote literal strings
+* #### Always quote string literals
   Don't assume an unquoted word will be treated as a string instead of a variable.
 
-* #### Prefer double quotes ( "" )for string literals
+* #### Prefer double quotes ( "" ) for string literals
    Only use single quotes ( '' ) when the string contains double quotes, to 
    avoid escaping.
 
