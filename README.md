@@ -387,6 +387,14 @@ communicating with the computer.
       say 2"5"
       say "I like" "apple pie"
    ```
+  
+### String Literals
+* #### Always quote literal strings
+  Don't assume an unquoted word will be treated as a string instead of a variable.
+
+* #### Prefer double quotes ( "" )for string literals
+   Only use single quotes ( '' ) when the string contains double quotes, to 
+   avoid escaping.
 
 ### PARSE
 * #### End a parse with a variable named "." or "trash" to catch leftover input
