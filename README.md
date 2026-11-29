@@ -418,7 +418,7 @@ communicating with the computer.
 
 * #### Separate directives from main code body with a labeled, single line block comment
    ```
-      main body of code
+      ...main body of code
       ...code
       ...code
   
