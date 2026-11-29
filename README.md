@@ -465,3 +465,7 @@ contributing.md for details.
 
 ## License
 This guide is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## Spread the word!
+A style guide isn't really any use if no one uses it. If you like the guide, 
+tell your friends, your colleagues, and share it on social media!  
