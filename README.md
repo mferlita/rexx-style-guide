@@ -416,7 +416,7 @@ communicating with the computer.
 ## Guidelines Specific to ooRexx
 * #### Prefer object methods over legacy functions
 
-* #### Separate directives from main code body with a single line labeled block comment
+* #### Separate directives from main code body with a labeled, single line block comment
    ```
       main body of code
       ...code
