@@ -377,7 +377,7 @@ communicating with the computer.
    ```
    /* Yes */
       name = "Fred"
-      say "Hi, my name is " || name || "."
+      say "Hi, my name is" name || "."
 
       X = "unknown"
       say "C1" || X
