@@ -370,22 +370,34 @@ communicating with the computer.
          
    ```
 
-### String Concatenation
-* #### Prefer explicit concatenation over implicit
+### Concatenation
+* #### Use explicit concatenation (the || operator) for concatenation without a space
+* #### Use implicit concatenation (just a space between terms) when a space is intended
+* #### Avoid abuttal concatenation
    ```
    /* Yes */
       name = "Fred"
-      say "My name is " || name || "."
-      
-      say 2 || "5"
-      say "I like " || "apple pie."
-   
-   /* No */
+      say "Hi, my name is " || name || "."
+
+      X = "unknown"
+      say "C1" || X
+  
+      total = 42
+      say "Total:" total
+  
+      self~setMethod(variableName || "=", "expose " || variableName || "; use strict arg value;" || variableName || "= value")
+
+   /* No - abuttal */
       name = "Fred"
-      say "My name is" name"."
-      
-      say 2"5"
-      say "I like" "apple pie"
+      say "Hi, my name is "name"."
+  
+      X = "unknown"
+      say "C1"X
+  
+      total = 42
+      say "Total:"total
+  
+      self~setMethod(variableName"=", "expose" variableName"; use strict arg value;" variableName "= value")
    ```
   
 ### String Literals
